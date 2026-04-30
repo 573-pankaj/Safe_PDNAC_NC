@@ -1,0 +1,44 @@
+# PDNAC-NC: Primal-Dual Natural Actor-Critic with Neural Critic
+# RTX GPU setup (CUDA 12.x compatible) — Safety-Gymnasium / SafePO edition
+#
+# Install PyTorch with CUDA support FIRST (separately) using:
+#   pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+# Then install the rest with:
+#   pip install -r requirements.txt
+
+# Deep learning
+torch==2.8.0
+
+# RL environments
+gymnasium==0.28.1
+mujoco==2.3.3
+safety-gymnasium>=1.0.0    # PKU-Alignment Safety-Gymnasium
+
+# Numerics & data
+numpy==2.0.2
+pandas==2.3.2
+
+# Plots (for plot_results.py)
+matplotlib>=3.7
+
+# Logging & progress
+tensorboardX==2.6.4
+tqdm==4.67.1
+
+# CUDA runtime (auto-installed by torch with CUDA wheels, listed for completeness)
+nvidia-cublas-cu12==12.8.4.1
+nvidia-cuda-cupti-cu12==12.8.90
+nvidia-cuda-nvrtc-cu12==12.8.93
+nvidia-cuda-runtime-cu12==12.8.90
+nvidia-cudnn-cu12==9.10.2.21
+nvidia-cufft-cu12==11.3.3.83
+nvidia-curand-cu12==10.3.9.90
+nvidia-cusolver-cu12==11.7.3.90
+nvidia-cusparse-cu12==12.5.8.93
+#nvidia-nccl-cu12==2.27.3
+# triton==3.4.0
+
+# Misc
+cloudpickle==3.1.1
+filelock==3.19.1
+Farama-Notifications==0.0.4
